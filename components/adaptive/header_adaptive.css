@@ -1,0 +1,71 @@
+@media screen and (max-width: 1199px) {
+    /* Main страница */
+header {
+   background-color: #f0dcc6;
+}
+
+.header_container {
+    width: 100%;
+    max-width: 980px;
+    margin: 0 auto;
+    display: flex;
+}
+
+.header_items {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.header_items--left {
+    display: flex;
+    align-items: center;
+    width: 300px;
+}
+
+.header_logo {
+    width: 80px;
+    height: 80px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+.header_title {
+    font-size: 25px;
+    font-family: 1;
+    font-style: italic;
+    font-weight: 500;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #983f00;
+}
+
+.header_items--right {
+    display: flex;
+    gap: 20px;
+}
+
+.header_right--item {
+    font-size: 19px;
+    font-family: 1;
+    font-style: italic;
+    font-weight: 500;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #983f00;
+    transition: 0.5s;
+}
+
+.header_right--item:hover {
+    color: #ff8400;
+}
+
+/* About us страница */
+
+/* Menu страница */
+
+/* Gallery страница */
+
+/* Contacts страница */
+}
