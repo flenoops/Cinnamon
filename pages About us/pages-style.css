@@ -1,0 +1,4 @@
+.header_right--item:nth-child(2) {
+    padding-bottom: 3px;
+    border-bottom: 2px solid #983f00;
+}

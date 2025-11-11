@@ -1,0 +1,187 @@
+.main {
+    background-color: #f7f3f3;
+}
+
+.main_container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+}
+
+/* Main страница */
+
+.main_section--first {
+    padding-top: 20px;
+}
+
+.main_section--first--title--text {
+    margin-bottom: 20px;
+}
+
+.main_section--first--text {
+    font-size: 19px;
+    font-family: 1;
+    font-style: italic;
+    font-weight: 500;
+    line-height: 100%;
+    letter-spacing: 0%;
+    margin-bottom: 20px;
+}
+
+/* About us страница */
+
+.main_third--section {
+    padding-top: 20px;
+}
+
+.main_third--section--items {
+    display: flex;
+    justify-content: space-between;
+    gap: 150px;
+    flex-wrap: wrap;
+}
+
+.main_third--section--block {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    max-width: 300px;
+}
+
+.main_third--section--img {
+    width: 300px;
+    border-radius: 10px;
+}
+
+.main_third--section--img--text {
+    margin-top: 10px;
+    font-size: 19px;
+    font-family: 1;
+    font-style: italic;
+    font-weight: 500;
+    line-height: 100%;
+    letter-spacing: 0%;
+    margin-bottom: 20px;
+}
+
+/* Menu страница */
+
+.main_fifth--section {
+    padding: 50px 0;
+    background-color: #fdf7f0;
+    font-family: 'Arial', sans-serif;
+}
+
+.main_fifth--section h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #4b2e2e;
+    text-align: center;
+}
+
+/* Два блока напитков слева и по центру */
+.main_fifth--section--items {
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 50px;
+}
+
+.menu-column {
+    width: 300px;
+}
+
+.menu-column ul {
+    list-style: none;
+    padding: 0;
+}
+
+.menu-column li {
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+.menu-column li span {
+    display: block;
+    font-size: 14px;
+    color: #6b4b4b;
+    margin-top: 5px;
+}
+
+/* Десерты под напитками по центру */
+.menu-desserts {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.menu-desserts ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    list-style: none;
+    padding: 0;
+}
+
+.menu-desserts li {
+    background: #fff5ee;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    line-height: 1.4;
+    text-align: center;
+}
+
+/* Gallery страница */
+
+.main_fourth--section {
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.main_fourth--section--images {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 500px 500px;
+    gap: 20px;
+    justify-content: center;
+    align-items: start;
+    max-width: 100%;
+}
+
+.main_fourth--section--img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.main_fourth--section--img--bottom {
+    grid-column: 1 / 2;
+    grid-row: 2 / 3;
+}
+
+/* Contacts страница */
+
+.main_section--second {
+    padding-top: 20px;
+}
+
+.main_section--second--texts {}
+
+.main_section--second--title--text {
+    margin-bottom: 7.5px;
+    font-size: 22px;
+}
+
+.main_section--second--text {
+    font-size: 19px;
+    font-family: 1;
+    font-style: italic;
+    font-weight: 500;
+    line-height: 100%;
+    letter-spacing: 0%;
+    margin-bottom: 7.5px;
+}

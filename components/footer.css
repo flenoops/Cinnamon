@@ -1,0 +1,62 @@
+/* Main страница */
+.footer {
+    background-color: #f0dcc6;
+}
+
+.footer_container {
+     width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+}
+
+.footer_items {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.footer_left--text {
+    font-size: 19px;
+    font-family: 1;
+    font-style: italic;
+    font-weight: 500;
+    line-height: 100%;
+    letter-spacing: 0%;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    color: #983f00;
+}
+
+.footer_center--text {
+    font-size: 19px;
+    font-family: 1;
+    font-style: italic;
+    font-weight: 500;
+    line-height: 100%;
+    letter-spacing: 0%;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    color: #983f00;
+}
+
+.footer_right--text {
+    font-size: 19px;
+    font-family: 1;
+    font-style: italic;
+    font-weight: 500;
+    line-height: 100%;
+    letter-spacing: 0%;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    color: #983f00;
+}
+
+/* About us страница */
+
+/* Menu страница */
+
+/* Gallery страница */
+
+/* Contacts страница */
